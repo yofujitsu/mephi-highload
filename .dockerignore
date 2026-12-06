@@ -1,0 +1,8 @@
+.git
+hw1
+report
+node_modules
+*.zip
+*.docx
+*.pdf
+*.exe
